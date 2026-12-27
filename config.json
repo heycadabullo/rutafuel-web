@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "maps": {
+    "primaryStyleUrl": "https://tiles.openfreemap.org/styles/liberty",
+    "fallbackStyleUrl": "https://tiles.versatiles.org/assets/styles/colorful/style.json"
+  },
+  "providers": {
+    "ES": {
+      "enabled": true,
+      "url": "https://sedeaplicaciones.minetur.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/EstacionesTerrestres/"
+    },
+    "FR": {
+      "enabled": true,
+      "url": "https://donnees.roulez-eco.fr/opendata/instantane"
+    },
+    "PT": {
+      "enabled": true,
+      "url": "https://precoscombustiveis.dgeg.gov.pt/api/PrecoComb/PesquisarPostos"
+    }
+  },
+  "routing": {
+    "orsBaseUrl": "https://api.heigit.org/ors",
+    "geoapifyBaseUrl": "https://api.geoapify.com/v1"
+  },
+  "cache": {
+    "stationTtlMinutes": 90,
+    "routeCacheDays": 14
+  }
+}
