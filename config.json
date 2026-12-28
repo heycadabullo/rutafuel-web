@@ -7,7 +7,7 @@
   "providers": {
     "ES": {
       "enabled": true,
-      "url": "https://sedeaplicaciones.minetur.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/EstacionesTerrestres/"
+      "url": "https://energia.serviciosmin.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/EstacionesTerrestres/"
     },
     "FR": {
       "enabled": true,
