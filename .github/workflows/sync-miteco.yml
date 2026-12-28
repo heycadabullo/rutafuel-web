@@ -1,9 +1,9 @@
-name: Sync MITECO Spain Backup
+name: Sync MITECO ES Backup
 
 on:
   schedule:
-    - cron: '0 */2 * * *' # Cada 2 horas
-  workflow_dispatch:       # Permite executalo manualmente cando queiras
+    - cron: '0 */3 * * *'
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -12,40 +12,54 @@ jobs:
   sync:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout repo
+      - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Descargar e validar JSON oficial do MITECO
-        id: fetch
+      - name: Download official MITECO feed
         run: |
-          URL="https://sedeaplicaciones.minetur.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/EstacionesTerrestres/"
-          HTTP_CODE=$(curl -sS -L --max-time 45 \
-            -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36" \
-            -H "Accept: application/json" \
-            -w "%{http_code}" -o raw_es.json "$URL" || echo "000")
+          set -e
+          URLS=(
+            "https://energia.serviciosmin.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/EstacionesTerrestres/"
+            "https://sedeaplicaciones.minetur.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/EstacionesTerrestres/"
+          )
 
-          echo "HTTP_CODE=$HTTP_CODE"
-          if [ "$HTTP_CODE" != "200" ]; then
-            echo "O MITECO non respondeu 200 ($HTTP_CODE). Mantense o backup anterior intacto."
-            echo "updated=false" >> "$GITHUB_OUTPUT"
+          SUCCESS=0
+          for URL in "${URLS[@]}"; do
+            echo "Trying $URL ..."
+            HTTP_CODE=$(curl -sS -L --compressed --max-time 60 --retry 2 --retry-delay 3 \
+              -H "Accept: application/json" \
+              -H "Accept-Language: es-ES,es;q=0.9" \
+              -H "User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36" \
+              -o es_raw.json -w "%{http_code}" "$URL" || true)
+
+            echo "HTTP status: $HTTP_CODE"
+            if [ "$HTTP_CODE" = "200" ] && grep -q "ListaEESSPrecio" es_raw.json; then
+              SUCCESS=1
+              echo "Valid MITECO JSON downloaded from $URL"
+              break
+            fi
+          done
+
+          if [ "$SUCCESS" -ne 1 ]; then
+            echo "Both MITECO hosts failed. Keeping previous backup."
+            rm -f es_raw.json
             exit 0
           fi
 
-          SIZE=$(wc -c < raw_es.json)
-          if [ "$SIZE" -lt 1000000 ] || ! grep -q "ListaEESSPrecio" raw_es.json; then
-            echo "Resposta incompleta ou non válida ($SIZE bytes). Mantense o backup anterior."
-            echo "updated=false" >> "$GITHUB_OUTPUT"
-            exit 0
-          fi
+          gzip -9 -c es_raw.json > es_backup.json.gz
+          rm -f es_raw.json
+          ls -lh es_backup.json.gz
 
-          gzip -9 -c raw_es.json > es_backup.json.gz
-          rm -f raw_es.json
-          echo "updated=true" >> "$GITHUB_OUTPUT"
-
-      - name: Publicar es_backup.json.gz
-        if: steps.fetch.outputs.updated == 'true'
+      - name: Commit updated backup
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add es_backup.json.gz
-          git diff --staged --quiet || (git commit -m "Actualizar es_backup.json.gz" && git push)
+          if [ -f es_backup.json.gz ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "github-actions[bot]@users.noreply.github.com"
+            git add es_backup.json.gz
+            if ! git diff --cached --quiet; then
+              git commit -m "chore: update MITECO ES backup"
+              git push
+            else
+              echo "No changes in es_backup.json.gz"
+            fi
+          fi
