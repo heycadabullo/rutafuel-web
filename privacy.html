@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RutaFuel — Privacy Policy</title>
+  <style>
+    :root {
+      --primary: #0B6E4F;
+      --bg: #F8FAF9;
+      --card: #FFFFFF;
+      --text: #1B2420;
+      --muted: #52615A;
+      --border: #DCE5E0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .wrap {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 28px 18px 56px;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+    .brand {
+      font-size: 1.4rem;
+      font-weight: 800;
+      color: var(--primary);
+      letter-spacing: -0.02em;
+    }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    nav button {
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      padding: 6px 11px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    nav button.active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #FFFFFF;
+    }
+    main {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 26px 24px;
+    }
+    h1 { margin-top: 0; font-size: 1.55rem; }
+    h2 { margin-top: 1.5rem; font-size: 1.1rem; color: var(--primary); }
+    p, li { color: var(--text); }
+    .updated { color: var(--muted); font-size: 0.9rem; margin-top: -6px; }
+    .lang-section { display: none; }
+    .lang-section.active { display: block; }
+    a { color: var(--primary); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">RutaFuel</div>
+      <nav aria-label="Language">
+        <button data-lang="en" class="active">English</button>
+        <button data-lang="gl">Galego</button>
+        <button data-lang="es">Español</button>
+        <button data-lang="pt">Português</button>
+        <button data-lang="fr">Français</button>
+        <button data-lang="de">Deutsch</button>
+      </nav>
+    </header>
+
+    <main>
+      <!-- ENGLISH -->
+      <section id="lang-en" class="lang-section active">
+        <h1>Privacy Policy — RutaFuel</h1>
+        <p class="updated">Last updated: December 28, 2026</p>
+        <p>RutaFuel is designed to work without user accounts and with minimal data exposure. We do not sell your personal data, do not display third-party ads in v1.0, and do not operate user-tracking servers.</p>
+        <h2>1. Data stored only on your device</h2>
+        <p>Your vehicle profiles, brand discounts, personal station notes, favorites, avoided stations, saved routes, and cached fuel prices are stored locally on your Android device (and may be backed up by Android's standard Auto Backup if enabled in your system settings). We cannot access this data.</p>
+        <h2>2. Location data</h2>
+        <p>When you grant location permission, RutaFuel reads your approximate or precise location only while you use the app in order to show nearby stations, detect the relevant country's official price feed, and calculate routes from your current position. Location is processed ephemerally and is never stored on our servers or used for advertising.</p>
+        <h2>3. Third-party services contacted by the app</h2>
+        <ul>
+          <li><strong>Official public fuel price feeds:</strong> MITECO (Spain, plus our static public mirror on GitHub Pages if the official server is temporarily unavailable), Roulez-Éco (France), and DGEG (Portugal).</li>
+          <li><strong>Routing &amp; geocoding:</strong> When you search for a destination or calculate a route, origin/destination coordinates and search queries are sent directly to OpenRouteService, Geoapify, or Android's native Geocoder solely to compute the route and detour times.</li>
+          <li><strong>Map tiles:</strong> Map data is loaded from OpenFreeMap / VersaTiles (OpenStreetMap).</li>
+          <li><strong>External navigation apps:</strong> When you tap "Go" or "Reviews", RutaFuel hands the station coordinates to the navigation app you choose (e.g., Google Maps or Waze), subject to that app's own privacy policy.</li>
+        </ul>
+        <h2>4. Children's privacy</h2>
+        <p>RutaFuel is a driving and route-planning utility intended for users aged 13 and older and is not directed to children.</p>
+        <h2>5. Deletion &amp; contact</h2>
+        <p>Because all personal preferences and notes stay on your device, you can delete all app data at any time by clearing the app's storage or uninstalling RutaFuel. For any privacy questions, contact: <a href="mailto:littlecupsguitar@gmail.com">littlecupsguitar@gmail.com</a>.</p>
+      </section>
+
+      <!-- GALEGO -->
+      <section id="lang-gl" class="lang-section">
+        <h1>Política de privacidade — RutaFuel</h1>
+        <p class="updated">Última actualización: 28 de decembro de 2026</p>
+        <p>RutaFuel está deseñada para funcionar sen contas de usuario e coa mínima exposición de datos. Non vendemos os teus datos persoais, non incluímos anuncios de terceiros na v1.0 e non mantemos servidores de seguimento.</p>
+        <h2>1. Datos gardados só no teu dispositivo</h2>
+        <p>Os teus perfís de vehículo, descontos por marca, notas privadas sobre estacións, favoritas, estacións evitadas, rutas frecuentes e prezos en caché gárdanse exclusivamente en local no teu móbil (e na copia automática estándar de Android se a tes activada no sistema). Non temos acceso a eses datos.</p>
+        <h2>2. Datos de localización</h2>
+        <p>Cando concedes permiso de localización, RutaFuel consulta a túa posición aproximada ou precisa só mentres usas a app para mostrar estacións próximas, detectar o país dos prezos oficiais e calcular rutas desde a túa posición. A localización trátase de forma efémera e nunca se garda en servidores propios nin se usa para publicidade.</p>
+        <h2>3. Servizos externos consultados pola app</h2>
+        <ul>
+          <li><strong>Fontes oficiais públicas de prezos:</strong> MITECO (España, xunto co noso espello público estático en GitHub Pages se o servidor oficial falla temporalmente), Roulez-Éco (Francia) e DGEG (Portugal).</li>
+          <li><strong>Rutas e busca de enderezos:</strong> Ao buscar un destino ou calcular unha ruta, as coordenadas de orixe/destino e a consulta envíanse directamente a OpenRouteService, Geoapify ou ao Geocoder nativo de Android co único fin de calcular a ruta e os desvíos.</li>
+          <li><strong>Mapas:</strong> Os mapas cárganse desde OpenFreeMap / VersaTiles (OpenStreetMap).</li>
+          <li><strong>Navegadores externos:</strong> Ao premer «Ir» ou «Reseñas», RutaFuel pasa as coordenadas á app de navegación que escollas (p. ex. Google Maps ou Waze), suxeita á súa propia política de privacidade.</li>
+        </ul>
+        <h2>4. Privacidade de menores</h2>
+        <p>RutaFuel é unha utilidade de condución e planificación de rutas dirixida a persoas maiores de 13 anos e non está enfocada a menores.</p>
+        <h2>5. Eliminación de datos e contacto</h2>
+        <p>Como todas as preferencias e notas se gardan no teu teléfono, podes eliminalas en calquera momento borrando os datos da app ou desinstalando RutaFuel. Para calquera dúbida sobre privacidade, escribe a: <a href="mailto:littlecupsguitar@gmail.com">littlecupsguitar@gmail.com</a>.</p>
+      </section>
+
+      <!-- ESPAÑOL -->
+      <section id="lang-es" class="lang-section">
+        <h1>Política de privacidad — RutaFuel</h1>
+        <p class="updated">Última actualización: 28 de diciembre de 2026</p>
+        <p>RutaFuel está diseñada para funcionar sin cuentas de usuario y con la mínima exposición de datos. No vendemos tus datos personales, no mostramos anuncios de terceros en la v1.0 y no operamos servidores de rastreo.</p>
+        <h2>1. Datos guardados solo en tu dispositivo</h2>
+        <p>Tus perfiles de vehículo, descuentos por marca, notas privadas sobre estaciones, favoritas, estaciones evitadas, rutas frecuentes y precios en caché se almacenan localmente en tu teléfono Android (y en la copia automática estándar de Android si la tienes activada). No tenemos acceso a esta información.</p>
+        <h2>2. Datos de ubicación</h2>
+        <p>Cuando concedes permiso de ubicación, RutaFuel lee tu posición aproximada o precisa únicamente mientras usas la app para mostrar estaciones cercanas, detectar el país de los precios oficiales y calcular rutas desde tu ubicación actual. La ubicación se procesa de forma efímera y nunca se almacena en servidores propios ni se usa para publicidad.</p>
+        <h2>3. Servicios externos utilizados por la app</h2>
+        <ul>
+          <li><strong>Fuentes oficiales públicas de precios:</strong> MITECO (España, junto con nuestro espejo público estático en GitHub Pages si el servidor oficial falla temporalmente), Roulez-Éco (Francia) y DGEG (Portugal).</li>
+          <li><strong>Rutas y geocodificación:</strong> Al buscar un destino o calcular una ruta, las coordenadas de origen/destino y el texto de búsqueda se envían directamente a OpenRouteService, Geoapify o al Geocoder nativo de Android únicamente para calcular la ruta y los desvíos.</li>
+          <li><strong>Mapas:</strong> Los mapas se cargan desde OpenFreeMap / VersaTiles (OpenStreetMap).</li>
+          <li><strong>Navegadores externos:</strong> Al pulsar «Ir» o «Reseñas», RutaFuel pasa las coordenadas a la app de navegación que elijas (p. ej., Google Maps o Waze), sujeta a su propia política de privacidad.</li>
+        </ul>
+        <h2>4. Privacidad de menores</h2>
+        <p>RutaFuel es una utilidad de conducción y planificación de rutas dirigida a usuarios mayores de 13 años y no está dirigida a niños.</p>
+        <h2>5. Eliminación de datos y contacto</h2>
+        <p>Dado que tus preferencias y notas permanecen en tu dispositivo, puedes eliminar todos los datos en cualquier momento borrando el almacenamiento de la app o desinstalando RutaFuel. Contacto de privacidad: <a href="mailto:littlecupsguitar@gmail.com">littlecupsguitar@gmail.com</a>.</p>
+      </section>
+
+      <!-- PORTUGUÊS -->
+      <section id="lang-pt" class="lang-section">
+        <h1>Política de Privacidade — RutaFuel</h1>
+        <p class="updated">Última atualização: 28 de dezembro de 2026</p>
+        <p>O RutaFuel foi concebido para funcionar sem conta de utilizador e com exposição mínima de dados. Não vendemos os seus dados pessoais, não exibimos anúncios de terceiros na v1.0 e não operamos servidores de rastreamento.</p>
+        <h2>1. Dados guardados apenas no seu dispositivo</h2>
+        <p>Os seus perfis de veículo, descontos por marca, notas privadas sobre postos, favoritos, postos evitados, rotas frequentes e preços em cache ficam guardados localmente no seu dispositivo Android (e na cópia de segurança automática padrão do Android, se ativada). Não temos acesso a estes dados.</p>
+        <h2>2. Dados de localização</h2>
+        <p>Quando concede permissão de localização, o RutaFuel utiliza a sua posição aproximada ou precisa apenas enquanto usa a aplicação para mostrar postos próximos, detetar o país dos preços oficiais e calcular rotas a partir da sua posição. A localização é tratada de forma efémera e nunca é armazenada em servidores próprios nem usada para publicidade.</p>
+        <h2>3. Serviços de terceiros contactados pela aplicação</h2>
+        <ul>
+          <li><strong>Fontes oficiais públicas de preços:</strong> MITECO (Espanha, incluindo o nosso espelho público estático no GitHub Pages caso o servidor oficial falhe temporariamente), Roulez-Éco (França) e DGEG (Portugal).</li>
+          <li><strong>Rotas e geocodificação:</strong> Ao pesquisar um destino ou calcular uma rota, as coordenadas de origem/destino e a pesquisa são enviadas diretamente ao OpenRouteService, Geoapify ou ao Geocoder nativo do Android apenas para calcular o trajeto e os desvios.</li>
+          <li><strong>Mapas:</strong> Os mapas são carregados a partir de OpenFreeMap / VersaTiles (OpenStreetMap).</li>
+          <li><strong>Aplicações de navegação externas:</strong> Ao tocar em «Ir» ou «Avaliações», o RutaFuel envia as coordenadas para a aplicação de navegação escolhida (ex. Google Maps ou Waze), sujeita à respetiva política de privacidade.</li>
+        </ul>
+        <h2>4. Privacidade de menores</h2>
+        <p>O RutaFuel é uma ferramenta de condução destinada a utilizadores com 13 ou mais anos e não se destina a crianças.</p>
+        <h2>5. Eliminação de dados e contacto</h2>
+        <p>Como todas as preferências e notas permanecem no seu telemóvel, pode apagar todos os dados a qualquer momento limpando o armazenamento da app ou desinstalando o RutaFuel. Contacto: <a href="mailto:littlecupsguitar@gmail.com">littlecupsguitar@gmail.com</a>.</p>
+      </section>
+
+      <!-- FRANÇAIS -->
+      <section id="lang-fr" class="lang-section">
+        <h1>Politique de confidentialité — RutaFuel</h1>
+        <p class="updated">Dernière mise à jour : 28 décembre 2026</p>
+        <p>RutaFuel est conçue pour fonctionner sans compte utilisateur et avec une exposition minimale des données. Nous ne vendons pas vos données personnelles, n'affichons aucune publicité tierce dans la v1.0 et n'exploitons aucun serveur de suivi.</p>
+        <h2>1. Données stockées uniquement sur votre appareil</h2>
+        <p>Vos profils de véhicule, remises par enseigne, notes privées sur les stations, favoris, stations évitées, trajets enregistrés et prix en cache sont stockés localement sur votre appareil Android (et peuvent être inclus dans la sauvegarde automatique standard d'Android si elle est activée). Nous n'avons pas accès à ces données.</p>
+        <h2>2. Données de localisation</h2>
+        <p>Lorsque vous accordez l'autorisation de localisation, RutaFuel lit votre position approximative ou précise uniquement pendant l'utilisation de l'application afin d'afficher les stations proches, détecter le flux officiel du pays concerné et calculer votre trajet. La localisation est traitée de manière éphémère et n'est jamais stockée sur nos serveurs ni utilisée à des fins publicitaires.</p>
+        <h2>3. Services tiers utilisés par l'application</h2>
+        <ul>
+          <li><strong>Sources officielles publiques des prix :</strong> MITECO (Espagne, ainsi que notre miroir public statique sur GitHub Pages en cas d'indisponibilité temporaire du serveur officiel), Roulez-Éco (France) et DGEG (Portugal).</li>
+          <li><strong>Itinéraires et géocodage :</strong> Lors d'une recherche de destination ou d'un calcul d'itinéraire, les coordonnées de départ/arrivée et la recherche sont envoyées directement à OpenRouteService, Geoapify ou au géocodeur natif d'Android uniquement pour calculer le trajet et les détours.</li>
+          <li><strong>Cartes :</strong> Les tuiles cartographiques sont chargées depuis OpenFreeMap / VersaTiles (OpenStreetMap).</li>
+          <li><strong>Applications GPS externes :</strong> Lorsque vous appuyez sur « Y aller » ou « Avis », RutaFuel transmet les coordonnées à l'application de navigation choisie (ex. Google Maps ou Waze), régie par sa propre politique de confidentialité.</li>
+        </ul>
+        <h2>4. Confidentialité des enfants</h2>
+        <p>RutaFuel est un outil d'aide à la conduite destiné aux utilisateurs âgés de 13 ans et plus et ne s'adresse pas aux enfants.</p>
+        <h2>5. Suppression des données et contact</h2>
+        <p>Toutes vos préférences et notes restant sur votre appareil, vous pouvez les supprimer à tout moment en effaçant les données de l'application ou en désinstallant RutaFuel. Contact : <a href="mailto:littlecupsguitar@gmail.com">littlecupsguitar@gmail.com</a>.</p>
+      </section>
+
+      <!-- DEUTSCH -->
+      <section id="lang-de" class="lang-section">
+        <h1>Datenschutzerklärung — RutaFuel</h1>
+        <p class="updated">Stand: 28. Dezember 2026</p>
+        <p>RutaFuel funktioniert ohne Benutzerkonto und mit minimaler Datenverarbeitung. Wir verkaufen keine personenbezogenen Daten, zeigen in v1.0 keine Werbung von Drittanbietern und betreiben keine Tracking-Server.</p>
+        <h2>1. Nur lokal auf deinem Gerät gespeicherte Daten</h2>
+        <p>Deine Fahrzeugprofile, Markenrabatte, privaten Notizen zu Tankstellen, Favoriten, gemiedenen Stationen, gespeicherten Routen und zwischengespeicherten Kraftstoffpreise werden ausschließlich lokal auf deinem Android-Gerät gespeichert (ggf. einschließlich der regulären Android-Sicherung, sofern im System aktiviert). Wir haben keinen Zugriff auf diese Daten.</p>
+        <h2>2. Standortdaten</h2>
+        <p>Wenn du die Standortberechtigung erteilst, liest RutaFuel deinen ungefähren oder genauen Standort nur während der aktiven Nutzung der App, um nahegelegene Tankstellen anzuzeigen, die offizielle Preisquelle des jeweiligen Landes zu wählen und Routen ab deinem Standort zu berechnen. Standortdaten werden nur flüchtig verarbeitet und niemals auf eigenen Servern gespeichert oder für Werbung genutzt.</p>
+        <h2>3. Von der App genutzte Drittanbieterdienste</h2>
+        <ul>
+          <li><strong>Offizielle öffentliche Preisquellen:</strong> MITECO (Spanien, ergänzt durch unseren statischen öffentlichen Mirror auf GitHub Pages bei vorübergehendem Serverausfall), Roulez-Éco (Frankreich) und DGEG (Portugal).</li>
+          <li><strong>Routenberechnung &amp; Geokodierung:</strong> Bei Zielsuche oder Routenplanung werden Start-/Zielkoordinaten und Suchbegriffe direkt an OpenRouteService, Geoapify oder den nativen Android-Geocoder übermittelt, ausschließlich zur Berechnung von Route und Umweg.</li>
+          <li><strong>Karten:</strong> Kartendaten werden von OpenFreeMap / VersaTiles (OpenStreetMap) geladen.</li>
+          <li><strong>Externe Navigations-Apps:</strong> Beim Tippen auf „Start“ oder „Bewertungen“ übergibt RutaFuel die Koordinaten an die gewählte Navigations-App (z. B. Google Maps oder Waze), für die deren eigene Datenschutzerklärung gilt.</li>
+        </ul>
+        <h2>4. Schutz von Kindern</h2>
+        <p>RutaFuel ist ein Routen- und Fahrwerkzeug für Nutzer ab 13 Jahren und richtet sich nicht an Kinder.</p>
+        <h2>5. Datenlöschung &amp; Kontakt</h2>
+        <p>Da alle Einstellungen und Notizen auf deinem Gerät bleiben, kannst du sämtliche Daten jederzeit durch Löschen des App-Speichers oder Deinstallieren von RutaFuel entfernen. Kontakt bei Datenschutzfragen: <a href="mailto:littlecupsguitar@gmail.com">littlecupsguitar@gmail.com</a>.</p>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    const buttons = document.querySelectorAll('nav button');
+    const sections = document.querySelectorAll('.lang-section');
+    function setLang(code) {
+      buttons.forEach(b => b.classList.toggle('active', b.dataset.lang === code));
+      sections.forEach(s => s.classList.toggle('active', s.id === 'lang-' + code));
+      document.documentElement.lang = code;
+    }
+    buttons.forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
+    const browserLang = (navigator.language || 'en').slice(0, 2).toLowerCase();
+    if (['en', 'gl', 'es', 'pt', 'fr', 'de'].includes(browserLang)) setLang(browserLang);
+  </script>
+</body>
+</html>
